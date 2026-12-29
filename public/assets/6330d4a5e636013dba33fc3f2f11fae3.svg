@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<g id="Shape">
+<path d="M7.19995 7.99995C7.19995 5.34898 9.34898 3.19995 12 3.19995C14.6509 3.19995 16.8 5.34898 16.8 7.99995C16.8 10.6509 14.6509 12.8 12 12.8C9.34898 12.8 7.19995 10.6509 7.19995 7.99995Z" fill="url(#paint0_linear_2506_549974)"/>
+<path d="M3.32797 19.8344C4.06899 16.4949 7.81153 14.2 12.0001 14.2C16.1886 14.2 19.9312 16.4949 20.6722 19.8344C20.9296 20.9945 19.9315 21.8 18.9996 21.8H5.00375C4.07603 21.8 3.06975 20.9981 3.32797 19.8344Z" fill="url(#paint1_linear_2506_549974)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2506_549974" x1="12.0001" y1="3.19995" x2="12.0001" y2="21.8" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6F6F7C"/>
+<stop offset="1" stop-color="#A4A4B2"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2506_549974" x1="12.0001" y1="3.19995" x2="12.0001" y2="21.8" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6F6F7C"/>
+<stop offset="1" stop-color="#A4A4B2"/>
+</linearGradient>
+</defs>
+</svg>

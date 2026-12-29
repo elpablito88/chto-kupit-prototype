@@ -1,0 +1,18 @@
+{
+  "name": "chto-kupit-prototype",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Кликабельный прототип вкладки «Что купить», версия 2",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npx --yes serve dist"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

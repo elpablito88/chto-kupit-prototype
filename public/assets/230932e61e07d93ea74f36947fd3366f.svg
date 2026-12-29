@@ -1,0 +1,40 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Symbol: Company stock" clip-path="url(#clip0_2538_39505)">
+<mask id="mask0_2538_39505" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+<circle id="Mask" cx="8" cy="8" r="8" fill="white"/>
+</mask>
+<g mask="url(#mask0_2538_39505)">
+<rect id="Rectangle" width="16" height="16" fill="#F50E11"/>
+</g>
+<g id="MOEXlogo-ru 2" clip-path="url(#clip1_2538_39505)">
+<path id="Vector" d="M2.33333 11.0889V7.07185H6.67778V4.66667H13.6037V11.0889H2.33333Z" fill="white"/>
+<path id="Vector_2" d="M4.68815 9.81704H4.6L4.15926 7.97852H3.32815V10.2074H3.7563V8.36889H3.84445L4.28519 10.2074H5.01556L5.4563 8.36889H5.54445V10.2074H5.9726V7.97852H5.14148L4.68815 9.81704ZM9.05778 10.2074H10.5815V9.81704H9.49852V9.26296H10.4304V8.88518H9.49852V8.36889H10.5815V7.97852H9.05778V10.2074ZM7.52148 9.88C7.03037 9.88 6.80371 9.54 6.80371 9.08667C6.80371 8.63333 7.03037 8.30593 7.52148 8.30593C8.0126 8.30593 8.23926 8.64593 8.23926 9.08667C8.23926 9.52741 8.0126 9.88 7.52148 9.88ZM7.52148 7.91556C6.77852 7.91556 6.35037 8.39407 6.35037 9.08667C6.35037 9.77926 6.77852 10.2704 7.52148 10.2704C8.26445 10.2704 8.6926 9.77926 8.6926 9.08667C8.6926 8.39407 8.26445 7.91556 7.52148 7.91556ZM10.8837 10.2074H11.3496L11.8659 9.32593L12.4326 10.2074H12.8985L12.1556 9.0363L12.8607 7.97852H12.3822L11.8911 8.77185L11.4 7.97852H10.9215L11.6015 9.0237L10.8837 10.2074Z" fill="#F50E11"/>
+</g>
+<g id="Embossing filter">
+<g clip-path="url(#clip2_2538_39505)">
+<path id="Edge" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM8 15.3333C12.0501 15.3333 15.3333 12.0501 15.3333 8C15.3333 3.94991 12.0501 0.666667 8 0.666667C3.94991 0.666667 0.666667 3.94991 0.666667 8C0.666667 12.0501 3.94991 15.3333 8 15.3333Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_2538_39505)"/>
+<circle id="Ellipse" cx="8" cy="8" r="7.33333" fill="url(#paint1_linear_2538_39505)"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2538_39505" x1="0" y1="0" x2="16" y2="16" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.15"/>
+<stop offset="1" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2538_39505" x1="-5.96046e-08" y1="-1.02953e-07" x2="16" y2="16" gradientUnits="userSpaceOnUse">
+<stop offset="0.1475" stop-opacity="0.15"/>
+<stop offset="0.500721" stop-color="white" stop-opacity="0"/>
+<stop offset="0.852707" stop-color="white" stop-opacity="0.15"/>
+</linearGradient>
+<clipPath id="clip0_2538_39505">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+<clipPath id="clip1_2538_39505">
+<rect width="11.3333" height="6.42222" fill="white" transform="translate(2.33333 4.66667)"/>
+</clipPath>
+<clipPath id="clip2_2538_39505">
+<rect width="16" height="16" rx="8" fill="white"/>
+</clipPath>
+</defs>
+</svg>
