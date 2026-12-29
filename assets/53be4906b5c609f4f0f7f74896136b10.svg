@@ -1,0 +1,50 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Symbol logo" clip-path="url(#clip0_2506_545160)">
+<mask id="mask0_2506_545160" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+<circle id="Mask" cx="16" cy="16" r="16" fill="white"/>
+</mask>
+<g mask="url(#mask0_2506_545160)">
+<rect id="Rectangle" width="32" height="32" fill="#FFD300"/>
+<g id="Group">
+<path id="Vector" d="M13.766 5.42759V7.18635H11.8795V8.94387H9.97859V10.7547H8.0765V16.7553C8.0765 16.7553 11.4269 19.7631 11.9034 20.1997V26.5836H20.1386V20.2295C20.6102 19.8003 23.9463 16.7529 23.9463 16.7529V10.7547H22.0538V8.96124H20.1374V7.18635H18.2234V5.42759H13.766Z" fill="white"/>
+<g id="Vector_2">
+<path d="M14.8873 17.2812H13.2718V25.1832H14.8873V17.2812Z" fill="#FFD300"/>
+<path d="M16.8025 15.649H15.187V25.1832H16.8025V15.649Z" fill="#FFD300"/>
+<path d="M18.7118 17.2812H17.0998V25.1832H18.7118V17.2812Z" fill="#FFD300"/>
+</g>
+<g id="Vector_3">
+<path d="M11.0628 17.595L9.44969 16.1786V12.1352H11.0628V17.595Z" fill="black"/>
+<path d="M12.9804 19.3575L11.3613 17.7972V10.3429H12.9804V19.3575Z" fill="black"/>
+<path d="M14.8873 8.58045H13.2718V17.0344H14.8873V8.58045Z" fill="black"/>
+<path d="M16.8025 6.81549H15.187V15.3029H16.8025V6.81549Z" fill="black"/>
+<path d="M20.9255 17.595L22.5387 16.1786V12.1352H20.9255V17.595Z" fill="black"/>
+<path d="M19.0127 19.3575L20.621 17.7972V10.3429H19.0127V19.3575Z" fill="black"/>
+<path d="M18.7118 8.58045H17.0998V17.0344H18.7118V8.58045Z" fill="black"/>
+</g>
+</g>
+</g>
+<g id="Embossing filter">
+<g clip-path="url(#clip1_2506_545160)">
+<path id="Edge" d="M16 32C24.8366 32 32 24.8366 32 16C32 7.16344 24.8366 0 16 0C7.16344 0 0 7.16344 0 16C0 24.8366 7.16344 32 16 32ZM16 30.6667C24.1002 30.6667 30.6667 24.1002 30.6667 16C30.6667 7.89982 24.1002 1.33333 16 1.33333C7.89982 1.33333 1.33333 7.89982 1.33333 16C1.33333 24.1002 7.89982 30.6667 16 30.6667Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_2506_545160)"/>
+<circle id="Ellipse" cx="16" cy="16" r="14.6667" fill="url(#paint1_linear_2506_545160)"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2506_545160" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.15"/>
+<stop offset="1" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2506_545160" x1="-1.19209e-07" y1="-2.05907e-07" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+<stop offset="0.1475" stop-opacity="0.15"/>
+<stop offset="0.500721" stop-color="white" stop-opacity="0"/>
+<stop offset="0.852707" stop-color="white" stop-opacity="0.15"/>
+</linearGradient>
+<clipPath id="clip0_2506_545160">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+<clipPath id="clip1_2506_545160">
+<rect width="32" height="32" rx="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

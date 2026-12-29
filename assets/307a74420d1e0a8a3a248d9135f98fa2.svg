@@ -1,0 +1,43 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Symbol: Company stock" clip-path="url(#clip0_2538_41336)">
+<mask id="mask0_2538_41336" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+<circle id="Mask" cx="16" cy="16" r="16" fill="white"/>
+</mask>
+<g mask="url(#mask0_2538_41336)">
+<rect id="Rectangle" width="32" height="32" fill="#F5F5F5"/>
+<g id="Group">
+<path id="Vector" d="M16 4C18.8836 4 21.5296 5.0164 23.5984 6.712L21.532 8.3644C19.978 7.2364 18.0664 6.5716 15.9988 6.5716C10.7908 6.5716 6.5704 10.7932 6.5704 16C6.5704 21.208 10.792 25.4284 15.9988 25.4284C21.2068 25.4284 25.4272 21.2068 25.4272 16C25.4272 15.88 25.4248 15.76 25.4212 15.64L27.8176 13.9096C27.9376 14.5888 27.9988 15.2872 27.9988 16C27.9988 22.6276 22.6264 28 15.9988 28C9.3712 28 4 22.6276 4 16C4 9.3724 9.3724 4 16 4Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_2538_41336)"/>
+<path id="Vector_2" d="M11.4856 13.0756L16 16L25.7416 8.86001L27.1888 11.2108L16 19.3876L11.4856 16.57V13.0756Z" fill-rule="evenodd" clip-rule="evenodd" fill="#229E39"/>
+</g>
+</g>
+<g id="Embossing filter">
+<g clip-path="url(#clip1_2538_41336)">
+<path id="Edge" d="M16 32C24.8366 32 32 24.8366 32 16C32 7.16344 24.8366 0 16 0C7.16344 0 0 7.16344 0 16C0 24.8366 7.16344 32 16 32ZM16 30.6667C24.1002 30.6667 30.6667 24.1002 30.6667 16C30.6667 7.89982 24.1002 1.33333 16 1.33333C7.89982 1.33333 1.33333 7.89982 1.33333 16C1.33333 24.1002 7.89982 30.6667 16 30.6667Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_2538_41336)"/>
+<circle id="Ellipse" cx="16" cy="16" r="14.6667" fill="url(#paint2_linear_2538_41336)"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2538_41336" x1="17.9596" y1="4" x2="5.2488" y2="21.1366" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0187C8"/>
+<stop offset="0.31332" stop-color="#08A652"/>
+<stop offset="0.72384" stop-color="#08A652"/>
+<stop offset="1" stop-color="#FAEF23"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2538_41336" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.15"/>
+<stop offset="1" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint2_linear_2538_41336" x1="-1.19209e-07" y1="-2.05907e-07" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+<stop offset="0.1475" stop-opacity="0.15"/>
+<stop offset="0.500721" stop-color="white" stop-opacity="0"/>
+<stop offset="0.852707" stop-color="white" stop-opacity="0.15"/>
+</linearGradient>
+<clipPath id="clip0_2538_41336">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+<clipPath id="clip1_2538_41336">
+<rect width="32" height="32" rx="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

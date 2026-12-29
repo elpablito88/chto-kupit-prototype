@@ -1,0 +1,71 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="17" height="16.3333" viewBox="0 0 17 16.3333" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Symbol logo">
+<g id="Symbol: Crypto" clip-path="url(#clip0_2538_39667)">
+<mask id="mask0_2538_39667" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="15" height="15">
+<circle id="Mask" cx="7.33333" cy="7.33333" r="7.33333" fill="white"/>
+</mask>
+<g mask="url(#mask0_2538_39667)">
+<rect id="Rectangle" width="14.6667" height="14.6667" fill="#E9EAFF"/>
+<g id="Group">
+<path id="Vector" d="M7.332 1.45606L3.72463 7.44229L7.332 5.8027V1.45606Z" fill="#8A92B2"/>
+<path id="Vector_2" d="M7.332 5.80268L3.72463 7.44228L7.332 9.57515V5.80268Z" fill="#62688F"/>
+<path id="Vector_3" d="M10.9401 7.44229L7.33207 1.45606V5.8027L10.9401 7.44229Z" fill="#62688F"/>
+<path id="Vector_4" d="M7.33207 9.57515L10.9401 7.44228L7.33207 5.80268V9.57515Z" fill="#454A75"/>
+<path id="Vector_5" d="M3.72463 8.12672L7.332 13.2106V10.2583L3.72463 8.12672Z" fill="#8A92B2"/>
+<path id="Vector_6" d="M7.33207 10.2583V13.2106L10.9421 8.12672L7.33207 10.2583Z" fill="#62688F"/>
+</g>
+</g>
+<g id="Embossing filter">
+<g clip-path="url(#clip1_2538_39667)">
+<path id="Edge" d="M7.33333 14.6667C11.3834 14.6667 14.6667 11.3834 14.6667 7.33333C14.6667 3.28325 11.3834 0 7.33333 0C3.28325 0 0 3.28325 0 7.33333C0 11.3834 3.28325 14.6667 7.33333 14.6667ZM7.33333 14.0556C11.0459 14.0556 14.0556 11.0459 14.0556 7.33333C14.0556 3.62075 11.0459 0.611111 7.33333 0.611111C3.62075 0.611111 0.611111 3.62075 0.611111 7.33333C0.611111 11.0459 3.62075 14.0556 7.33333 14.0556Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_2538_39667)"/>
+<circle id="Ellipse" cx="7.33333" cy="7.33333" r="6.72222" fill="url(#paint1_linear_2538_39667)"/>
+</g>
+</g>
+</g>
+<circle id="Ellipse_2" cx="12.3333" cy="11.6667" r="4.16667" stroke="#1A1A1F"/>
+<g id="Currency 2">
+<mask id="mask1_2538_39667" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="8" y="8" width="8" height="8">
+<ellipse id="Mask_2" cx="12.3334" cy="11.6667" rx="3.6667" ry="3.66667" fill="white"/>
+</mask>
+<g mask="url(#mask1_2538_39667)">
+<rect id="Rectangle_2" x="8.66667" y="8" width="7.3334" height="7.33333" fill="#F7931A"/>
+<path id="Vector_7" d="M13.949 11.1443C14.022 10.6564 13.6505 10.3941 13.1426 10.2192L13.3073 9.55827L12.905 9.45801L12.7446 10.1015C12.6389 10.0752 12.5302 10.0503 12.4223 10.0257L12.5839 9.37792L12.1818 9.27766L12.0169 9.93834C11.9294 9.9184 11.8434 9.89869 11.76 9.87795L11.7605 9.87589L11.2056 9.73736L11.0986 10.167C11.0986 10.167 11.3971 10.2355 11.3908 10.2397C11.5538 10.2804 11.5832 10.3882 11.5783 10.4737L11.3906 11.2266C11.4018 11.2295 11.4164 11.2336 11.4324 11.24C11.419 11.2367 11.4047 11.233 11.3899 11.2295L11.1268 12.2842C11.1069 12.3337 11.0563 12.4079 10.9425 12.3797C10.9465 12.3856 10.65 12.3068 10.65 12.3068L10.4503 12.7673L10.9738 12.8978C11.0712 12.9222 11.1667 12.9477 11.2606 12.9718L11.0942 13.6403L11.496 13.7405L11.6609 13.0792C11.7707 13.1089 11.8772 13.1364 11.9815 13.1623L11.8172 13.8206L12.2195 13.9209L12.386 13.2537C13.072 13.3835 13.5878 13.3311 13.805 12.7107C13.9799 12.2111 13.7963 11.9229 13.4353 11.735C13.6982 11.6744 13.8962 11.5015 13.949 11.1443V11.1443ZM13.0298 12.4333C12.9055 12.9328 12.0643 12.6628 11.7916 12.595L12.0125 11.7094C12.2853 11.7775 13.1598 11.9122 13.0298 12.4333V12.4333ZM13.1543 11.1371C13.0408 11.5915 12.3407 11.3606 12.1136 11.304L12.3139 10.5008C12.541 10.5574 13.2724 10.6631 13.1543 11.1371V11.1371Z" fill="white"/>
+</g>
+<g id="Embossing filter_2">
+<g clip-path="url(#clip2_2538_39667)">
+<path id="Edge_2" d="M12.3334 15.3333C14.3584 15.3333 16.0001 13.6917 16.0001 11.6667C16.0001 9.64162 14.3584 8 12.3334 8C10.3083 8 8.66667 9.64162 8.66667 11.6667C8.66667 13.6917 10.3083 15.3333 12.3334 15.3333ZM12.3334 15.0278C14.1897 15.0278 15.6945 13.523 15.6945 11.6667C15.6945 9.81038 14.1897 8.30556 12.3334 8.30556C10.4771 8.30556 8.97223 9.81038 8.97223 11.6667C8.97223 13.523 10.4771 15.0278 12.3334 15.0278Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint2_linear_2538_39667)"/>
+<ellipse id="Ellipse_3" cx="12.3334" cy="11.6667" rx="3.36114" ry="3.36111" fill="url(#paint3_linear_2538_39667)"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2538_39667" x1="0" y1="0" x2="14.6667" y2="14.6667" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.15"/>
+<stop offset="1" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2538_39667" x1="-7.58605e-08" y1="-1.15597e-07" x2="14.6667" y2="14.6667" gradientUnits="userSpaceOnUse">
+<stop offset="0.1475" stop-opacity="0.15"/>
+<stop offset="0.500721" stop-color="white" stop-opacity="0"/>
+<stop offset="0.852707" stop-color="white" stop-opacity="0.15"/>
+</linearGradient>
+<linearGradient id="paint2_linear_2538_39667" x1="8.66667" y1="8" x2="16" y2="15.3334" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.15"/>
+<stop offset="1" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint3_linear_2538_39667" x1="8.66667" y1="8" x2="16" y2="15.3334" gradientUnits="userSpaceOnUse">
+<stop offset="0.1475" stop-opacity="0.15"/>
+<stop offset="0.500721" stop-color="white" stop-opacity="0"/>
+<stop offset="0.852707" stop-color="white" stop-opacity="0.15"/>
+</linearGradient>
+<clipPath id="clip0_2538_39667">
+<rect width="14.6667" height="14.6667" fill="white"/>
+</clipPath>
+<clipPath id="clip1_2538_39667">
+<rect width="14.6667" height="14.6667" rx="7.33333" fill="white"/>
+</clipPath>
+<clipPath id="clip2_2538_39667">
+<rect x="8.66667" y="8" width="7.3334" height="7.33333" rx="3.66667" fill="white"/>
+</clipPath>
+</defs>
+</svg>
