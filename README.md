@@ -12,12 +12,12 @@ npm run build
 npm start
 ```
 
-Готовый сайт собирается в папку `dist`. Ветка `gh-pages` содержит собранную версию для GitHub Pages.
+Готовый сайт (`index.html`, `app.js`, `app.css`) собирается в корень репозитория. GitHub Pages берёт его из ветки `main`.
 
 ## Устройство
 
 - `src/template.html`: разметка экранов
 - `src/app.js`: данные и логика
 - `src/app.css`: общие стили
-- `public/assets`: картинки
+- `assets`: картинки и шрифт
 - `scripts`: сборка

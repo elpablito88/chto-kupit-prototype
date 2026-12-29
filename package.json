@@ -5,7 +5,7 @@
   "description": "Кликабельный прототип вкладки «Что купить», версия 2",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "start": "npx --yes serve dist"
+    "start": "npx --yes serve ."
   },
   "dependencies": {
     "@fontsource-variable/inter": "^6.0.1",

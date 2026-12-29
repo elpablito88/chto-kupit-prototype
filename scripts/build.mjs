@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { build } from 'esbuild';
 import { compile } from './template.mjs';
-const r = new URL('..', import.meta.url).pathname, out = r + 'dist/';
-fs.rmSync(out, { recursive: true, force: true }); fs.cpSync(r + 'public', out, { recursive: true });
+const r = new URL('..', import.meta.url).pathname, out = r;
+// Сайт собирается в корень репозитория: отсюда его берёт GitHub Pages
 const tpl = { name: 'template', setup(b) { b.onLoad({ filter: /template\.html$/ }, (a) => ({ contents: compile(fs.readFileSync(a.path, 'utf8')), loader: 'js', resolveDir: r }));
   // В прототипе шрифт называется просто Inter
   b.onLoad({ filter: /inter[\\/]index\.css$/ }, (a) => ({ contents: fs.readFileSync(a.path, 'utf8').replaceAll('Inter Variable', 'Inter'), loader: 'css' })); } };
